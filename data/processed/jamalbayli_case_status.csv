@@ -1,0 +1,5 @@
+Drive_Mechanism,Status,Detail
+Water Drive,Calculated,"final Omega_p_bar=0.8710, Omega_m_bar=0.7799, Active waterdrive"
+Gas Cap Drive,Not applicable,Case has initial free gas; the paper's formulation (Eqs. 5-12) assumes p0 above bubble point and initial oil saturation of 1.
+Solution Gas Drive,Calculated,"final Omega_p_bar=1.5404, Omega_m_bar=1.0070, Depletion"
+Combination Drive,Not applicable,Case has initial free gas; the paper's formulation (Eqs. 5-12) assumes p0 above bubble point and initial oil saturation of 1.

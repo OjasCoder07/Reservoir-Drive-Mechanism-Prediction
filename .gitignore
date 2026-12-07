@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.pytest_cache/
+.vs/
+project_changes_backup.zip
+data/raw/reservoir_drive_dataset.csv
+data/raw/reservoir_drive_dataset_better.csv
+data/raw/reservoir_drive_dataset_old.csv
+
+README.md

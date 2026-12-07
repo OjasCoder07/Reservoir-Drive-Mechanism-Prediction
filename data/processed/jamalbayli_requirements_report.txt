@@ -1,0 +1,7 @@
+Jamalbayli index calculation could not be performed.
+
+Missing inputs:
+  - cases.Water Drive.initial_volume: Provide either initial_oil_in_place_sm3 (CMG Results: Entire Field - Oil In Place SC at t = 0) or initial_hcpv_rm3 (Pore Volume HC at t = 0), for the oil zone being analysed.
+  - cases.Gas Cap Drive.initial_volume: Provide either initial_oil_in_place_sm3 (CMG Results: Entire Field - Oil In Place SC at t = 0) or initial_hcpv_rm3 (Pore Volume HC at t = 0), for the oil zone being analysed.
+  - cases.Solution Gas Drive.initial_volume: Provide either initial_oil_in_place_sm3 (CMG Results: Entire Field - Oil In Place SC at t = 0) or initial_hcpv_rm3 (Pore Volume HC at t = 0), for the oil zone being analysed.
+  - cases.Combination Drive.initial_volume: Provide either initial_oil_in_place_sm3 (CMG Results: Entire Field - Oil In Place SC at t = 0) or initial_hcpv_rm3 (Pore Volume HC at t = 0), for the oil zone being analysed.

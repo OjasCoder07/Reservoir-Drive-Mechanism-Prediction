@@ -1,0 +1,12 @@
+{
+  "pvt_table_csv": null,
+  "bubble_point_kPa": null,
+  "volatile_oil": null,
+  "rock_compressibility_1_per_kPa": null,
+  "cases": {
+    "Water Drive": {"initial_free_gas": null, "initial_oil_in_place_sm3": null, "initial_hcpv_rm3": null},
+    "Gas Cap Drive": {"initial_free_gas": null, "initial_oil_in_place_sm3": null, "initial_hcpv_rm3": null},
+    "Solution Gas Drive": {"initial_free_gas": null, "initial_oil_in_place_sm3": null, "initial_hcpv_rm3": null},
+    "Combination Drive": {"initial_free_gas": null, "initial_oil_in_place_sm3": null, "initial_hcpv_rm3": null}
+  }
+}
