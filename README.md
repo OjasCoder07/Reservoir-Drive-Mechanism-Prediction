@@ -134,7 +134,7 @@ The following results were obtained from the implemented CMG cases:
 |---|---|
 | Water Drive | Active waterdrive |
 | Gas Cap Drive | Not applicable due to initial free gas |
-| Solution Gas Drive | Inconclusive; multiple classifications possible |
+| Solution Gas Drive | Depletion Drive |
 | Combination Drive | Not applicable due to initial free gas |
 
 The results demonstrate why checking the applicability of an engineering method is important before interpreting its output.
@@ -270,7 +270,3 @@ Potential future improvements include:
 - Incorporating additional reservoir and fluid properties.
 - Expanding production diagnostics and uncertainty analysis.
 - Integrating additional simulation cases.
-
-## 11. Disclaimer
-
-This project is intended for academic and research purposes. Its predictions and diagnostic outputs should not be treated as definitive reservoir engineering decisions or substitutes for comprehensive reservoir studies.
